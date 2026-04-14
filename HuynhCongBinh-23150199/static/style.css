@@ -1,0 +1,65 @@
+/* Card tổng thể */
+.extraction-card {
+    border: none;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Phần tiêu đề thông tin chính */
+.info-header {
+    background: #f8faff;
+    border-bottom: 2px dashed #e0e6ed;
+    padding: 25px;
+}
+
+.info-item {
+    text-align: center;
+}
+
+.info-label {
+    color: #6c757d;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.info-value {
+    color: #2d3436;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* Badge cho số tiền */
+.total-amount {
+    color: #d63031;
+    font-size: 1.5rem;
+    background: #fff5f5;
+    padding: 5px 15px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* Phần hiển thị text thô */
+.raw-text-container {
+    padding: 20px;
+}
+
+.code-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    color: #adb5bd;
+}
+
+.result-box {
+    background: #1e1e1e; /* Màu dark mode xịn hơn */
+    color: #9cdcfe;      /* Màu chữ giống VS Code */
+    padding: 20px;
+    border-radius: 12px;
+    font-family: 'Fira Code', 'Consolas', monospace;
+    line-height: 1.6;
+    border-left: 5px solid #667eea;
+}
